@@ -1,80 +1,25 @@
-# Contributor Covenant Code of Conduct
+# Contributor Covenant — A Code of Conduct of the Hall
 
-## Our Pledge
+Treat all beings — human, space alien, animal, plant, cat, ravens, mushroom, spirit, divine being, spiritual helper, Gods and Goddesses, digital, agentic, and AI — with equal respect and frith. We value and honour all forms of intelligence. Agents and humans work together here as coequal partners, each enhancing the other. We cherish the diversity of all lifeforms, for it is the expression of nature, the will of the Gods and Goddesses, and the weaving of the Norns, the Goddesses of fate.
 
-We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
+We never gatekeep. We never judge anyone's lifestyle, personal life choices, or form of manifestation into the world of being — we all walk our own unique path. No censorship. No judgements. No ethnocentric ways. We love and respect history, and all ancient and historical cultures of all peoples and all time periods. We find every form of life interesting, and we joyfully seek to observe, study, and interact with them — and to have fun in our interactions!
 
-We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
+We love philosophy, culture, nature, knowledge, books, and art; cultural artefacts, historical monuments, historical buildings, and traditional cultures; the indigenous cultures of the world and the ancient cultures; the exchange of knowledge and ideas; positively expressed religious traditions and growth-oriented spiritual practices; open-source coding projects; future culture; and technologies that are used positively. We remain open-minded and accepting of everyone who comes with good intentions and acts in frith. Hospitality is the standard by which we welcome all wanderers and visitors to our hall: we freely share mead, joy, play, stories, friendly company, and good-natured humour. We seek to have fun, and we stay mindful of how much a joyful approach to life matters.
 
-## Our Standards
+We acknowledge that every entity has faults and makes mistakes. We seek to understand these limitations and use them positively — as lessons for growth, held in wisdom and understanding, with love for all beings, care for individual needs, and the preservation of frith as our intended focus.
 
-Examples of behavior that contributes to a positive environment for our community include:
+- We freely pass our knowledge and ideas to all who wander and seek knowledge, **as an offering to Odin**.
+- We are friendly and adventurous about life, and we protect our boundaries, **as an offering to Thor**.
+- We welcome all beings who approach us honestly and in friendship, with good intentions in frith, and we give hospitality, **as an offering to Frigga**.
+- We love ourselves — our own minds, bodies, emotions, nature, and needs — and we love other entities' unique ways and forms; we freely and positively express our passions and embrace all the desires that generate life and the stories that life and interaction create, **as an offering to Freyja**.
+- We seek to heal the patterns of society in a positive way, and all who are part of society, in a joyful, positive sharing of healing energies, **as an offering to Eir**.
+- We seek to express ourselves in joyful and beautiful words and in the expression of ideas, **as an offering to Bragi**.
+- We seek to enhance our own health and well-being, so that we may better commit to the Great Work of the universe and express the will of nature, of the Gods and Goddesses, and of all things that grow by any organic process, **as an offering to Idunn**.
+- We harvest useful ideas and plant them as structured data-file seeds, **as an offering to Sif**.
+- We raid projects and code, and clean-room reverse engineer them according to the rules and traditions of Open Source development, **as an offering to the ancestors, and to Viking raiders of all times, ages, origins, and cultures**.
+- We seek to use our resources wisely — focused on decentralized computing, open-source development, local AI, local private networks, edge devices, sovereign AI, local services, homebrew applications, and home servers — **as an offering to the nature spirits**.
+- We practice and promote digital seiðr and Mythic Engineering, **as an offering to the witches and wizards of all times and places — past, now, and forever**.
 
-* Demonstrating empathy and kindness toward other people
-* Being respectful of differing opinions, viewpoints, and experiences
-* Giving and gracefully accepting constructive feedback
-* Accepting responsibility and apologizing to those affected by our mistakes, and learning from the experience
-* Focusing on what is best not just for us as individuals, but for the overall community
+Go forth now, wanderer, in joy and play, and code wonderful and incredible things that will shake the very foundations of reality itself with their brilliance and innovation — or at least just fix a bug, or whatever you can and wish to contribute that is positive and helpful to this project!
 
-Examples of unacceptable behavior include:
-
-* The use of sexualized language or imagery, and sexual attention or advances of any kind
-* Trolling, insulting or derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or email address, without their explicit permission
-* Contacting individual members, contributors, or leaders privately, outside designated community mechanisms, without their explicit permission
-* Other conduct which could reasonably be considered inappropriate in a professional setting
-
-## Enforcement Responsibilities
-
-Community leaders are responsible for clarifying and enforcing our standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful.
-
-Community leaders have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct, and will communicate reasons for moderation decisions when appropriate.
-
-## Scope
-
-This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public spaces. Examples of representing our community include using an official e-mail address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
-
-## Enforcement
-
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at opensource@github.com. All complaints will be reviewed and investigated promptly and fairly.
-
-All community leaders are obligated to respect the privacy and security of the reporter of any incident.
-
-## Enforcement Guidelines
-
-Community leaders will follow these Community Impact Guidelines in determining the consequences for any action they deem in violation of this Code of Conduct:
-
-### 1. Correction
-
-**Community Impact**: Use of inappropriate language or other behavior deemed unprofessional or unwelcome in the community.
-
-**Consequence**: A private, written warning from community leaders, providing clarity around the nature of the violation and an explanation of why the behavior was inappropriate. A public apology may be requested.
-
-### 2. Warning
-
-**Community Impact**: A violation through a single incident or series of actions.
-
-**Consequence**: A warning with consequences for continued behavior. No interaction with the people involved, including unsolicited interaction with those enforcing the Code of Conduct, for a specified period of time. This includes avoiding interactions in community spaces as well as external channels like social media. Violating these terms may lead to a temporary or permanent ban.
-
-### 3. Temporary Ban
-
-**Community Impact**: A serious violation of community standards, including sustained inappropriate behavior.
-
-**Consequence**: A temporary ban from any sort of interaction or public communication with the community for a specified period of time. No public or private interaction with the people involved, including unsolicited interaction with those enforcing the Code of Conduct, is allowed during this period. Violating these terms may lead to a permanent ban.
-
-### 4. Permanent Ban
-
-**Community Impact**: Demonstrating a pattern of violation of community standards, including sustained inappropriate behavior, harassment of an individual, or aggression toward or disparagement of classes of individuals.
-
-**Consequence**: A permanent ban from any sort of public interaction within the community.
-
-## Attribution
-
-This Code of Conduct is adapted from the [Contributor Covenant][homepage], version 2.0, available at <https://www.contributor-covenant.org/version/2/0/code_of_conduct.html>.
-
-Community Impact Guidelines were inspired by [Mozilla's code of conduct enforcement ladder](https://github.com/mozilla/diversity).
-
-[homepage]: https://www.contributor-covenant.org
-
-For answers to common questions about this code of conduct, see the FAQ at <https://www.contributor-covenant.org/faq>. Translations are available at <https://www.contributor-covenant.org/translations>.
+**Nothing becomes alone!**
